@@ -7,7 +7,7 @@ Welcome to the Markdown wiki!
 # Conclusion/Wrapup/End Note/Comment [Go to File](https://github.com/hsteissberg/Markdown/blob/main/FRESCO_Conclusion.md)
 
 # Bug Issues
-<https://github.com/hsteissberg/github-FRESCO/blob/master/LimnoTech_FRESCO_issues_June_16_BUG.md>
+<https://github.com/LimnoTech/Markdown/blob/main/issues/LimnoTech_FRESCO_issues_June_16_BUG.md>
 
 # Non-Bug Issues
-<https://github.com/hsteissberg/github-FRESCO/blob/master/LimnoTech_FRESCO_issues_June_16_Non-BUG.md>
+<https://github.com/LimnoTech/Markdown/blob/main/issues/LimnoTech_FRESCO_issues_June_16_Non-BUG.md>
